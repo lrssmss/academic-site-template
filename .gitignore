@@ -1,0 +1,16 @@
+# Local CV automation config: holds absolute paths on your own machine.
+cv-automation/cv-config.env
+
+# Hash marker written by update-cv.sh
+.cv-md-hash
+
+# CV build scratch
+cv-automation/node_modules/
+cv-automation/package*.json
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*~
+.vscode/
+.idea/
