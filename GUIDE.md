@@ -117,16 +117,23 @@ to refresh makes every later step immediate rather than theoretical.
 Your site is live at `https://yourusername.github.io`. It says "Your Name" and
 is full of the word EDIT. That is correct. It is on the internet.
 
+If Pages was already switched on when you arrived, that is normal too: for a
+repository named `yourusername.github.io`, GitHub often enables it by itself.
+
 **A note on how this works, since it will save you confusion later.** Every time
 you save a change to a file on GitHub, GitHub rebuilds the site and republishes
 it, in about a minute. There is no "publish" button and no upload step. Editing
 the file *is* publishing. This is why the guide keeps telling you to look at
 what you are about to save.
 
-Except that the site folder is `site/`, not the root, so let us fix that now:
-in **Settings > Pages**, set the folder to `/site` instead of `/ (root)` and
-save again. GitHub then serves the eight pages and ignores the guide, the
-licence and the CV automation, which visitors have no reason to see.
+**Why the pages sit at the top level.** GitHub Pages will only publish from the
+root of the repository or from a folder called `/docs`, and nothing else. So
+`index.html` and its companions live at the root, next to this guide and the
+licence. Those extra files are served too, harmlessly: nobody will ever visit
+`yourname.eu/GUIDE.md`. Once you have finished setting up, you can delete
+`GUIDE.md`, `GUIDE.fr.md`, the two `.docx` copies, `LICENSE` and
+`cv-automation/` if you prefer a tidy repository. Nothing on the site depends on
+them.
 
 ---
 
@@ -134,7 +141,7 @@ licence and the CV automation, which visitors have no reason to see.
 
 The whole of the basic track is this one motion, repeated:
 
-1. Click a file in your repository, for example `site/index.html`.
+1. Click a file in your repository, for example `index.html`.
 2. Click the **pencil icon** at the top right of the file view.
 3. Change the text.
 4. Scroll to the bottom. Write a short note in **Commit changes** saying what
@@ -204,10 +211,10 @@ colleague reads before deciding whether to email you. Two or three sentences
 about what you actually work on, not a list of your posts: the Roles section
 underneath already does that.
 
-**Images.** Two files: `site/headshot.jpg` (square, about 400x400) and
-`site/hero.jpg` (wide, about 1600x600). Both are currently grey placeholders
+**Images.** Two files: `headshot.jpg` (square, about 400x400) and
+`hero.jpg` (wide, about 1600x600). Both are currently grey placeholders
 saying REPLACE ME. To swap one: click it in the repository, click the pencil,
-and upload yours; or drag your file into the `site/` folder with the same
+and upload yours; or drag your file into the repository with the same
 filename. Keep them under about 300 KB each, or your page will be slow on a
 phone in a lecture theatre.
 
@@ -247,7 +254,7 @@ almost every academic website leaves out. Write it.
 
 ### 4.4 `publications.html` and `pubs.js` — the page that maintains itself
 
-**You do not list publications on this page.** Open `site/pubs.js` and change
+**You do not list publications on this page.** Open `pubs.js` and change
 exactly one line:
 
 ```js
@@ -314,8 +321,8 @@ whole mechanism:
 </div>
 ```
 
-The **Download CV (PDF)** button points at `site/CV.pdf`. Export a PDF from your
-Word CV, name it `CV.pdf`, and upload it into `site/`. Done. (The advanced track
+The **Download CV (PDF)** button points at `CV.pdf`. Export a PDF from your
+Word CV, name it `CV.pdf`, and upload it into the repository. Done. (The advanced track
 automates precisely this step, and nothing else. If you are not doing the
 advanced track, exporting a PDF twice a year is not a problem worth solving.)
 
@@ -344,7 +351,7 @@ statement about your practice that you did not write is a false statement about
 your practice, published under your name. If you want the page, write it
 yourself, badly if necessary.
 
-To drop the page: delete `site/ai.html` and remove the `<a href="ai.html">` line
+To drop the page: delete `ai.html` and remove the `<a href="ai.html">` line
 from the nav in the seven other files.
 
 ---
@@ -463,5 +470,5 @@ Publications need nothing: that is the point of Part 4.4.
 
 *Built from a working site by Lukas Rass-Masson. MIT licensed: copy it, change
 it, publish it, no need to ask. Fonts are under the SIL Open Font License, see
-`site/fonts/FONT-LICENSES.md`. If you improve something, a pull request is
+`fonts/FONT-LICENSES.md`. If you improve something, a pull request is
 welcome but not expected.*

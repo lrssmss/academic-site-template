@@ -25,7 +25,7 @@ SOFTWARE.
 Note on scope. This licence covers the template: the HTML scaffolding, the
 stylesheet, pubs.js, the CV automation scripts, and the guides. It does not
 cover the fonts in site/fonts/, which carry their own licence: see
-site/fonts/FONT-LICENSES.md.
+fonts/FONT-LICENSES.md.
 
 Once you have replaced the placeholder text with your own, the words you write
 are yours and this licence says nothing about them.

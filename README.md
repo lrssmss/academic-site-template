@@ -14,21 +14,27 @@ above are the ones kept up to date.*
 ## What this is
 
 ```
-site/
-├── index.html          Home: name, photo, short bio, roles
-├── research.html       Research statement: past / current / future
-├── publications.html   Publications, fed live from your ORCID record
-├── teaching.html       Teaching, courses, doctoral supervision
-├── cv.html             Short CV, plus a link to a PDF
-├── engagement.html     Open access, recordings, media
-├── ai.html             How you use AI in your work (optional, read the guide)
-├── contact.html        Contact details
-├── style.css           The whole design, in one file
-├── pubs.js             The ORCID feed. One line to configure.
-└── fonts/              Three self-hosted OFL fonts, no third-party requests
+index.html          Home: name, photo, short bio, roles
+research.html       Research statement: past / current / future
+publications.html   Publications, fed live from your ORCID record
+teaching.html       Teaching, courses, doctoral supervision
+cv.html             Short CV, plus a link to a PDF
+engagement.html     Open access, recordings, media
+ai.html             How you use AI in your work (optional, read the guide)
+contact.html        Contact details
+style.css           The whole design, in one file
+pubs.js             The ORCID feed. One line to configure.
+fonts/              Three self-hosted OFL fonts, no third-party requests
+hero.jpg            Placeholder banner image. Replace it.
+headshot.jpg        Placeholder portrait. Replace it.
 
-cv-automation/          Optional. Needs a terminal. Ignore it if that is not you.
+cv-automation/      Optional. Needs a terminal. Ignore it if that is not you.
+GUIDE.md            The guide. Delete it once you are set up, if you like.
 ```
+
+The pages sit at the top level because GitHub Pages publishes only from the
+repository root or from `/docs`. That is also why there is nothing to configure:
+name your repository `yourusername.github.io` and it publishes as it stands.
 
 It is plain HTML. To change a page, you read it and edit the words. There is
 nothing between you and the file: no theme, no generator, no dependency, no
@@ -68,6 +74,6 @@ guide explains why that second pass is not paranoia.
 
 MIT, see [LICENSE](LICENSE). Copy it, change it, publish it, no need to ask.
 Fonts are under the SIL Open Font License: see
-[`site/fonts/FONT-LICENSES.md`](site/fonts/FONT-LICENSES.md).
+[`fonts/FONT-LICENSES.md`](fonts/FONT-LICENSES.md).
 
 Built from a working site by [Lukas Rass-Masson](https://lukas.rass-masson.eu).

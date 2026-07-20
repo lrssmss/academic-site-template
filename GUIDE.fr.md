@@ -128,11 +128,14 @@ adresse en ligne à rafraîchir rend concrète chacune des étapes suivantes.
 1. Dans votre nouveau dépôt, cliquez sur **Settings** (barre supérieure).
 2. Cliquez sur **Pages** (colonne de gauche).
 3. Sous **Source**, choisissez **Deploy from a branch**.
-4. Branche : `main`. Dossier : `/site`. Cliquez sur **Save**.
+4. Branche : `main`. Dossier : `/ (root)`. Cliquez sur **Save**.
 5. Patientez une minute ou deux, puis rechargez l'écran Settings > Pages.
 
 Votre site est en ligne à l'adresse `https://votrepseudo.github.io`. Il affiche
 « Your Name » et il est rempli du mot EDIT. C'est normal. Il est sur internet.
+
+Si Pages était déjà activé à votre arrivée, c'est normal également : pour un
+dépôt nommé `votrepseudo.github.io`, GitHub l'active souvent de lui-même.
 
 **Une remarque sur le fonctionnement, qui vous évitera des perplexités.** Chaque
 fois que vous enregistrez une modification sur GitHub, GitHub reconstruit et
@@ -140,9 +143,14 @@ republie le site, en une minute environ. Il n'y a ni bouton « publier » ni
 téléversement. **Modifier le fichier, c'est publier.** D'où l'insistance de ce
 guide sur la relecture avant enregistrement.
 
-Le dossier servi est bien `/site` et non la racine : GitHub publie ainsi les
-huit pages et ignore le guide, la licence et l'automatisation du CV, que les
-visiteurs n'ont aucune raison de voir.
+**Pourquoi les pages sont à la racine.** GitHub Pages ne publie que depuis la
+racine du dépôt ou depuis un dossier nommé `/docs`, et rien d'autre. C'est
+pourquoi `index.html` et ses voisins se trouvent à la racine, à côté de ce guide
+et de la licence. Ces fichiers supplémentaires sont servis eux aussi, sans
+inconvénient : personne n'ira jamais consulter `votrenom.eu/GUIDE.fr.md`. Une
+fois l'installation terminée, vous pouvez supprimer `GUIDE.md`, `GUIDE.fr.md`,
+les deux copies `.docx`, `LICENSE` et `cv-automation/` si vous préférez un dépôt
+propre. Rien dans le site n'en dépend.
 
 ---
 
@@ -150,7 +158,7 @@ visiteurs n'ont aucune raison de voir.
 
 Tout le parcours de base tient dans ce geste, répété :
 
-1. Cliquez sur un fichier de votre dépôt, par exemple `site/index.html`.
+1. Cliquez sur un fichier de votre dépôt, par exemple `index.html`.
 2. Cliquez sur l'**icône de crayon** en haut à droite.
 3. Modifiez le texte.
 4. Descendez en bas de page. Dans **Commit changes**, écrivez une courte note
@@ -224,11 +232,11 @@ ce qu'un collègue lit avant de décider de vous écrire. Deux ou trois phrases 
 ce que vous faites réellement, et non la liste de vos fonctions : la rubrique
 « Roles » en dessous s'en charge déjà.
 
-**Images.** Deux fichiers : `site/headshot.jpg` (carré, environ 400 x 400) et
-`site/hero.jpg` (large, environ 1600 x 600). Ce sont pour l'instant des
+**Images.** Deux fichiers : `headshot.jpg` (carré, environ 400 x 400) et
+`hero.jpg` (large, environ 1600 x 600). Ce sont pour l'instant des
 placeholders gris portant la mention REPLACE ME. Pour en remplacer un : cliquez
 dessus dans le dépôt, puis sur le crayon, et téléversez le vôtre ; ou glissez
-votre fichier dans le dossier `site/` sous le même nom. Restez sous 300 Ko
+votre fichier dans le dépôt sous le même nom. Restez sous 300 Ko
 environ, faute de quoi votre page sera lente sur un téléphone en amphi.
 
 Pour supprimer l'image de bandeau, supprimez tout le bloc
@@ -269,7 +277,7 @@ celle que presque tous les sites académiques omettent. Écrivez-la.
 
 ### 4.4 `publications.html` et `pubs.js` — la page qui s'entretient seule
 
-**Vous n'inscrivez pas vos publications sur cette page.** Ouvrez `site/pubs.js`
+**Vous n'inscrivez pas vos publications sur cette page.** Ouvrez `pubs.js`
 et modifiez exactement une ligne :
 
 ```js
@@ -340,8 +348,8 @@ trois lignes. Voilà tout le mécanisme :
 </div>
 ```
 
-Le bouton **Download CV (PDF)** pointe vers `site/CV.pdf`. Exportez un PDF depuis
-votre CV Word, nommez-le `CV.pdf`, téléversez-le dans `site/`. Terminé. (Le
+Le bouton **Download CV (PDF)** pointe vers `CV.pdf`. Exportez un PDF depuis
+votre CV Word, nommez-le `CV.pdf`, téléversez-le dans le dépôt. Terminé. (Le
 parcours avancé automatise précisément cette étape, et rien d'autre. Si vous ne
 suivez pas ce parcours, exporter un PDF deux fois par an n'est pas un problème
 qui mérite d'être résolu.)
@@ -371,7 +379,7 @@ question de goût : un exposé de votre pratique que vous n'avez pas écrit est 
 exposé faux de votre pratique, publié sous votre nom. Si vous voulez la page,
 écrivez-la vous-même, mal s'il le faut.
 
-Pour supprimer la page : supprimez `site/ai.html` et retirez la ligne
+Pour supprimer la page : supprimez `ai.html` et retirez la ligne
 `<a href="ai.html">` de la navigation dans les sept autres fichiers.
 
 ---
@@ -498,5 +506,5 @@ Les publications ne demandent rien : c'est tout l'objet de la partie 4.4.
 
 *Construit à partir d'un site en production par Lukas Rass-Masson. Sous licence
 MIT : copiez, modifiez, publiez, sans demander. Les polices relèvent de la SIL
-Open Font License, voir `site/fonts/FONT-LICENSES.md`. Si vous améliorez quelque
+Open Font License, voir `fonts/FONT-LICENSES.md`. Si vous améliorez quelque
 chose, une pull request est bienvenue sans être attendue.*
